@@ -67,9 +67,20 @@ kubectl describe pod -l app=YOUR_USERNAME-web     # events at the bottom
 kubectl logs deploy/YOUR_USERNAME-web
 ```
 
+## 3. Access Via Port Forwarding
 
+Lets now access our deployed app via port forwarding by running:
 
-## 3. Publish it with an Ingress
+```bash
+kubectl port-forward service/YOUR_USERNAME-web 8080:80
+```
+And access it by opening following in your browser:
+
+```bash
+http://localhost:8080
+```
+
+## 4. Publish it with an Ingress
 
 The cluster has one public address, `https://techbiolab.dev.bsc.es`, and each
 app gets its own path on it.
