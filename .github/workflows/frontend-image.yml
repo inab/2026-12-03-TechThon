@@ -1,5 +1,5 @@
 # Builds the frontend image and publishes it to GitHub's container registry:
-#   ghcr.io/inab/2026-11-03-techthon-frontend
+#   ghcr.io/inab/2026-12-03-techthon-frontend
 #
 #   push to main (frontend/ changed)  -> tags "main" and "sha-<commit>"
 #   tag v1.2.3                        -> tags "1.2.3", "1.2" and "latest"
@@ -22,7 +22,7 @@ on:
   workflow_dispatch:
 
 env:
-  IMAGE: ghcr.io/inab/2026-11-03-techthon-frontend
+  IMAGE: ghcr.io/inab/2026-12-03-techthon-frontend
 
 jobs:
   image:

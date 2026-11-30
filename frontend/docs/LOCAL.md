@@ -151,7 +151,7 @@ NUXT_OAUTH_KEYCLOAK_REDIRECT_URL=https://workshop.example.com/annie/auth/keycloa
 
 ## Publishing the image
 
-GitHub Actions builds the image for `linux/amd64` and `linux/arm64` and publishes it as **`ghcr.io/inab/2026-11-03-techthon-frontend`** (workflow: `.github/workflows/frontend-image.yml` at the repository root).
+GitHub Actions builds the image for `linux/amd64` and `linux/arm64` and publishes it as **`ghcr.io/inab/2026-12-03-techthon-frontend`** (workflow: `.github/workflows/frontend-image.yml` at the repository root).
 
 | When | Tags |
 |---|---|
