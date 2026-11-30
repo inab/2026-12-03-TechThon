@@ -10,10 +10,10 @@ host: techbiolab.dev.bsc.es
 scheme: https
 ingressClassName: nginx
 
-# The published image, fixed to one build (main at commit ed4195e).
+# The published image, fixed to one build (main at commit 5d6f6cc).
 image:
-  repository: ghcr.io/inab/2026-11-03-techthon-frontend
-  tag: sha-ed4195e
+  repository: ghcr.io/inab/2026-12-03-techthon-frontend
+  tag: sha-5d6f6cc
   pullPolicy: IfNotPresent
 
 keycloak:

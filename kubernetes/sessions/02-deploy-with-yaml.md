@@ -10,8 +10,8 @@ Run the commands from the `kubernetes/` folder, with `KUBECONFIG` set (session 1
 ## The app
 
 A small web page with a Keycloak login, from
-[inab/2026-11-03-TechThon](https://github.com/inab/2026-11-03-TechThon). It's
-one container image, `ghcr.io/inab/2026-11-03-techthon-frontend`, listening on
+[inab/2026-12-03-TechThon](https://github.com/inab/2026-12-03-TechThon). It's
+one container image, `ghcr.io/inab/2026-12-03-techthon-frontend`, listening on
 port 3000. All its settings come from environment variables. It refuses to
 start if one is missing, and its log says which.
 

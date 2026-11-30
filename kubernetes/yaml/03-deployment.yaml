@@ -21,7 +21,7 @@ spec:
         runAsGroup: 1000
       containers:
         - name: web
-          image: ghcr.io/inab/2026-11-03-techthon-frontend:sha-ed4195e
+          image: ghcr.io/inab/2026-12-03-techthon-frontend:sha-5d6f6cc
           ports:
             - name: http
               containerPort: 3000
