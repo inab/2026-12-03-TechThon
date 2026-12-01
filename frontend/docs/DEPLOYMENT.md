@@ -44,7 +44,7 @@ If your chart uses other value names, update the example file and [EVENT_DAY.md]
 
 ## What the chart has to do
 
-**Run the image:** `ghcr.io/inab/2026-11-03-techthon-frontend:<tag>`. It's public, listens on port **3000**, runs as user 1000, and needs no volumes and about 128 MiB of memory.
+**Run the image:** `ghcr.io/inab/2026-12-03-techthon-frontend:<tag>`. It's public, listens on port **3000**, runs as user 1000, and needs no volumes and about 128 MiB of memory.
 
 **Set these environment variables,** shown for `path: annie`:
 
