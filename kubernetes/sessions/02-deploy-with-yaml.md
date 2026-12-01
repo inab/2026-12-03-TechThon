@@ -36,7 +36,6 @@ Open each file and read the comments: they explain every part.
    Replace YOUR_NAME with your username that you provided when signing up
 
 2. **The `REPLACE` values**, from the coordinator:
-   - `01-configmap.yaml`: the Keycloak address, realm and client ID
    - `02-secret.yaml`: the client secret, and any random text of 32 or more
      characters for `NUXT_APP_SECRET`, for example from `openssl rand -hex 24`
 
@@ -69,7 +68,11 @@ Look at what you created:
 
 ```bash
 kubectl get configmap,secret,deployment,replicaset,pod,service -l app=YOUR_USERNAME-web
+```
+```bash
 kubectl describe pod -l app=YOUR_USERNAME-web     # events at the bottom
+```
+```bash
 kubectl logs deploy/YOUR_USERNAME-web
 ```
 
@@ -113,6 +116,8 @@ Pods read the ConfigMap and Secret only when they start. After changing them:
 
 ```bash
 kubectl apply -f yaml/01-configmap.yaml -f yaml/02-secret.yaml
+```
+```bash
 kubectl rollout restart deploy/YOUR_USERNAME-web
 ```
 
