@@ -78,12 +78,12 @@ kubectl logs deploy/YOUR_USERNAME-web
 Lets now access our deployed app via port forwarding by running:
 
 ```bash
-kubectl port-forward service/YOUR_USERNAME-web 8080:80
+kubectl port-forward service/YOUR_USERNAME-web 8081:80
 ```
 And access it by opening following in your browser:
 
 ```bash
-http://localhost:8080
+http://localhost:8081
 ```
 
 ## 4. Publish it with an Ingress
