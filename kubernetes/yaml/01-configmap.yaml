@@ -12,8 +12,15 @@ data:
   # Your app's path: it runs at https://techbiolab.dev.bsc.es/YOUR_USERNAME/
   NUXT_APP_BASE_URL: /YOUR_USERNAME/
   NUXT_SESSION_COOKIE_PATH: /YOUR_USERNAME/
+  
+  #Comment following 2 lines when testing port forwarding
   NUXT_PUBLIC_APP_URL: https://techbiolab.dev.bsc.es/YOUR_USERNAME/
   NUXT_OAUTH_KEYCLOAK_REDIRECT_URL: https://techbiolab.dev.bsc.es/YOUR_USERNAME/auth/keycloak
+
+  #Uncomment Following lines when testing port forwarding
+  #NUXT_PUBLIC_APP_URL: http://localhost:8081/YOUR_USERNAME/
+  #NUXT_OAUTH_KEYCLOAK_REDIRECT_URL: http://localhost:8081/YOUR_USERNAME/auth/keycloak
+
   # Keycloak (from the coordinator)
   NUXT_OAUTH_KEYCLOAK_SERVER_URL: https://inb.bsc.es/auth
   NUXT_OAUTH_KEYCLOAK_REALM: techthon2026
