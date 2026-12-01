@@ -68,20 +68,35 @@ Turn on the VPN, then:
 
 ```bash
 export KUBECONFIG=~/YOUR_USERNAME.kubeconfig      
+```
+
+Test If you are connected:
+```bash
 kubectl get pods
 ```
 
-`No resources found in techthon namespace.` means it works.
 
 ## Look around
 
 ```bash
 kubectl config get-contexts              # which cluster, user and namespace you use
+```
+```bash
 kubectl auth whoami                      # who the cluster thinks you are
+```
+```bash
 kubectl auth can-i create deployments    # yes, in techthon
+```
+```bash
 kubectl auth can-i create deployments -n default   # no: only your namespace
+```
+```bash
 kubectl get pods,deployments,services,ingresses    # what's running in techthon
+```
+```bash
 kubectl get resourcequota,limitrange     # the namespace's limits
+```
+```bash
 kubectl explain pod                      # built-in documentation for any object
 ```
 
