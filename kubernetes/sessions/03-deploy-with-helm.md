@@ -45,6 +45,11 @@ release name is also the name of your objects.
 
 ```bash
 helm install YOUR_USERNAME ./chart -f my-values.yaml
+```
+
+Check:
+
+```bash
 kubectl get pods -l app.kubernetes.io/instance=YOUR_USERNAME -w
 ```
 
