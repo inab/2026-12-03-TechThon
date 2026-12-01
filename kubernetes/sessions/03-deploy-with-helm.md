@@ -69,8 +69,14 @@ your app
 
 ```bash
 helm list                          # releases in the namespace
+```
+```bash
 helm get values YOUR_USERNAME      # what you installed with
+```
+```bash
 helm history YOUR_USERNAME         # one line per install or upgrade
+```
+```bash
 helm rollback YOUR_USERNAME 1      # back to revision 1 (your first path)
 ```
 
