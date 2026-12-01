@@ -48,8 +48,14 @@ Open each file and read the comments: they explain every part.
 Check first (the server validates without creating anything), then apply. The
 four files go together, so the ConfigMap and Secret exist before the pod needs them:
 
+Dry run:
+
 ```bash
 kubectl apply --dry-run=server -f yaml/01-configmap.yaml -f yaml/02-secret.yaml -f yaml/03-deployment.yaml -f yaml/04-service.yaml
+```
+Apply:
+
+```bash
 kubectl apply -f yaml/01-configmap.yaml -f yaml/02-secret.yaml -f yaml/03-deployment.yaml -f yaml/04-service.yaml
 ```
 
