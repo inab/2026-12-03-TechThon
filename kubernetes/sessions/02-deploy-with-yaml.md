@@ -97,6 +97,9 @@ Service → your pods.
 
 ```bash
 kubectl apply -f yaml/05-ingress.yaml
+```
+Check if object was created
+```bash
 kubectl get ingress YOUR_USERNAME-web
 ```
 
