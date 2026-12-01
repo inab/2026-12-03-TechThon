@@ -67,7 +67,11 @@ through, so the API is reached on port 443.
 Turn on the VPN, then:
 
 ```bash
-export KUBECONFIG=~/YOUR_USERNAME.kubeconfig      
+export KUBECONFIG=Path_to_file/YOUR_USERNAME.kubeconfig      #NOTE: Please put absolute path of your kubeconfig file
+```
+To make this permanent, add this to "~/.bashrc" file and apply :
+```bash
+source ~/.bashrc
 ```
 
 Test If you are connected:
