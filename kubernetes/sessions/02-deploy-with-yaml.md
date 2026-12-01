@@ -39,8 +39,6 @@ Open each file and read the comments: they explain every part.
    - `02-secret.yaml`: the client secret, and any random text of 32 or more
      characters for `NUXT_APP_SECRET`, for example from `openssl rand -hex 24`
 
-   The client ID is a name (for example `nuxt-workshop`); the client secret is
-   the long random string. Don't swap them.
 
 ## 2. Deploy
 
