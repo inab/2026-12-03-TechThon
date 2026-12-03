@@ -84,7 +84,7 @@ kubectl port-forward service/YOUR_USERNAME-web 8081:80
 And access it by opening following in your browser:
 
 ```bash
-http://localhost:8081
+http://localhost:8081/YOUR_USERNAME
 ```
 
 ## 4. Publish it with an Ingress
