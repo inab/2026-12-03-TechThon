@@ -9,7 +9,7 @@
 You need:
 - **`kubectl`**, the Kubernetes command line, version 1.33–1.35
 - **`helm`**, version 3 or 4
-- Chrome or Firefox
+- Browser (Chrome/Firefox etc)
 - the **BSC VPN**
 
 ### Install kubectl
